@@ -435,6 +435,8 @@ a { color: inherit; }
   color: var(--ink-soft);
 }
 
+.visitor-counter:not(.visitor-counter-visible) { display: none !important; }
+
 @media (max-width: 860px) { .book-grid { grid-template-columns: 1fr; max-width: 460px; } }
 
 /* ---------- CONTACT ---------- */
