@@ -437,6 +437,27 @@ a { color: inherit; }
 
 @media (max-width: 860px) { .book-grid { grid-template-columns: 1fr; max-width: 460px; } }
 
+/* ---------- CONTACT ---------- */
+.contact { padding-top: 24px; }
+.contact-box {
+  padding: clamp(32px, 6vw, 56px);
+  background: radial-gradient(circle at 85% 15%, var(--night-soft), var(--night));
+  border-radius: 32px;
+}
+.contact-email-row { display: flex; align-items: center; gap: 16px; margin-top: 16px; }
+.contact-box p:not(.eyebrow) { max-width: 36em; margin: 0; color: #c9c4e6; }
+.contact-email { display: block; width: fit-content; margin-top: 0; }
+.contact-email-icon { display: block; width: 22px; height: 22px; padding: 0; border-radius: 50%; background: transparent; box-shadow: none; }
+.contact-email-icon:hover { background: transparent; box-shadow: 0 0 0 4px color-mix(in srgb, #60a5fa 20%, transparent); }
+.social-coming { display: flex; flex-wrap: wrap; gap: 18px 28px; margin-top: 28px; color: var(--ink-soft); }
+.social-item { display: inline-flex; align-items: center; gap: 9px; font-size: .9rem; }
+.social-item svg, .social-icon { width: 22px; height: 22px; display: block; }
+
+@media (max-width: 720px) {
+  .contact-email-row { align-items: flex-start; }
+  .contact-email { max-width: 100%; overflow-wrap: anywhere; }
+}
+
 /* ---------- CTA ---------- */
 .cta-box {
   background: radial-gradient(circle at 85% 15%, var(--night-soft), var(--night));
