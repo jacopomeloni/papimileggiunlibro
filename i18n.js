@@ -1,5 +1,5 @@
 (() => {
-  const placeholder = /\{\{([\w.-]+)\}\}/g;
+  const placeholder = /\{\{\s*([\w.-]+)\s*\}\}/g;
   const textTemplates = [];
   const attributeTemplates = [];
   const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
